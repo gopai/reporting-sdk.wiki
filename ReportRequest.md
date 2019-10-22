@@ -4,11 +4,11 @@ The ReportRequest is a data structure that follows a builder pattern for creatin
 
 It follows the build pattern of:
 
-`ReportRequest.report(ReportName).setReportGUID(GUID)
+ReportRequest.report(ReportName).setReportGUID(GUID)
 
      .column(ColumnName).setFilter(FilterValue).setVisible(Visible).build()
 
-     .column(ColumnName).setFilter(FilterValue).setVisible(Visible).build()`
+     .column(ColumnName).setFilter(FilterValue).setVisible(Visible).build()
 
 The ReportRequest contains the Report Name, Report GUID, and a list of filter columns. There are the appropriate getter and setter methods for these variables.
 
