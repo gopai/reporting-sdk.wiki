@@ -6,9 +6,9 @@ It follows the build pattern of:
 
      ReportRequest.report(ReportName).setReportGUID(GUID)
 
-          .column(ColumnName).setFilter(FilterValue).setVisible(Visible).build()
+          .column("ColumnName").setFilter("FilterValue").setVisible(Visible).build()
 
-          .column(ColumnName).setFilter(FilterValue).setVisible(Visible).build(); 
+          .column("ColumnName").setFilter("FilterValue").setVisible(Visible).build(); 
 etc
 
 * The report method - Is a static constructor that sets the report name.
