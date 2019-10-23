@@ -10,9 +10,9 @@
 
 # reporting-sdk Client for Report API
 
-This repository holds example code demonstrating how to interact with PAI's [paireports.com](https://www.paireports.com/myreports/GetLogin.event). PAI Reports has several ways of interfacing with its data. One of the easiest ways to retrieve data is through the Report API. This API is designed around a standard HTTP request process and will allow access to any data that a user can access through the screens provided within PAI Reports. Using this API, you can develop applications that utilize the huge amount of data that PAI Reports collects and stores to build new and exciting things. PAI Report's Report API also provides mechanisms for filtering, sorting, and adjusting the number of columns produced in response to your requests to make it easier for your applications to work.
+This repository holds a client which gives access to interact with PAI's [paireports.com](https://www.paireports.com/myreports/GetLogin.event). PAI Reports has several ways of interfacing with its data. One of the easiest ways to retrieve data is through the Report API. The API is designed around a standard HTTP request process and will allow access to any data that a user can access through the screens provided within PAI Reports. Using this SDK which gives access to our API, you can develop applications that utilize the huge amount of data that PAI Reports collects and stores to build new and exciting things. PAI Report's Report API also provides mechanisms for filtering, sorting, and adjusting the number of columns produced in response to your requests to make it easier for your applications to work.
 
-This API is based on standard HTTP practices and primarily uses key-value pairs for passing filters, sort orders, and report selections. The documentation below describes the available commands. 
+This API is based on standard HTTP practices and primarily uses key-value pairs for passing filters, sort orders, and report selections.
 
 ## API Documentation
 This SDK contains a client that allows a user to login and establish a session with PAI Reports. This documentation will not go into those details.
