@@ -1,3 +1,5 @@
+# Wikis
+
 [PAIClient](https://github.com/gopai/reporting-sdk/wiki/PAIClient)
 
 [ReportConfig](https://github.com/gopai/reporting-sdk/wiki/ReportConfig)
@@ -6,18 +8,18 @@
 
 [StreamUtil](https://github.com/gopai/reporting-sdk/wiki/StreamUtil)
 
-# PAI Reports Example Client for Report API
+# reporting-sdk Client for Report API
 
-This repository holds example code demonstrating how to interact with PAI's paireports.com. PAI Reports has several ways of interfacing with its data. One of the easiest ways to retrieve data is through the Report API. This API is designed around a standard HTTP request process and will allow access to any data that a user can access through the screens provided within PAI Reports. Using this API, you can develop applications that utilize the huge amount of data that PAI Reports collects and stores to build new and exciting things. PAI Report's Report API also provides mechanisms for filtering, sorting, and adjusting the number of columns produced in response to your requests to make it easier for your applications to work.
+This repository holds example code demonstrating how to interact with PAI's [paireports.com](https://www.paireports.com/myreports/GetLogin.event). PAI Reports has several ways of interfacing with its data. One of the easiest ways to retrieve data is through the Report API. This API is designed around a standard HTTP request process and will allow access to any data that a user can access through the screens provided within PAI Reports. Using this API, you can develop applications that utilize the huge amount of data that PAI Reports collects and stores to build new and exciting things. PAI Report's Report API also provides mechanisms for filtering, sorting, and adjusting the number of columns produced in response to your requests to make it easier for your applications to work.
 
 This API is based on standard HTTP practices and primarily uses key-value pairs for passing filters, sort orders, and report selections. The documentation below describes the available commands. 
 
 ## API Documentation
-The example application is a demonstration of how to login and establish a session with PAI Reports. This documenation will not go into those details.
+This SDK contains a client that allows a user to login and establish a session with PAI Reports. This documentation will not go into those details.
 
 After a session has been established, retrieving data requires four pieces of data. 
  * Report Path (ex. `/GetNewUserReport.event`)
-  * Operation
+ * Operation
  * predefined configuration identifier, if desired (ex. `ReportGUID=14E0CB59-CE95-E411-8519-D4AE52896C05`)
  * data format of the result (ex. `ReportCmd=CustomCommand&CustomCmdList=DownloadCSV` to download as CSV format)
  * filters and sort orders that you desire for this run. (`F_Username=Bill`)
