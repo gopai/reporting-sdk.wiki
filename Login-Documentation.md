@@ -1,4 +1,4 @@
-## Login Process
+## Login Documentation
 The login process requires an HTTP POST request. Several headers are required including `User-Agent`, `Content-Type`, and a `Method` of `POST`. 
 ```java
 // Java example showing connection creation for login
