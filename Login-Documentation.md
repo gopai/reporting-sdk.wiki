@@ -20,4 +20,4 @@ The login event ```Login.event``` requires `Username` and `Password`. These two 
 
 <p>Since we use cookies, once a login is performed and authenticated, a session token is provided back to the client from the server. Our API stores this session token in a variable and will be used to identify a specific login occurrence. A representation of this client-server communication is below.</p> 
 
-![alt text](https://github.com/gopai/paireportsclient/blob/master/client-server%20diagram.png)
+![alt text](https://github.com/gopai/reporting-sdk/blob/master/client-server%20diagram.png)
