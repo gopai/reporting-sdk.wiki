@@ -7,3 +7,14 @@
 * runQuery - Runs a query against the database and returns results in the specified form.
 * isConnected - This method sends a heartbeat.event request to the server to identify if the session is still live.
 * logOut - Sends the DoLogout.event to the server to end your session.
+
+## Example
+```
+PAIClient client = new PAIClient();
+boolean connected = client.connect("Username", "Password");
+if (connected) {
+     InputStream stream = client.retrieveReportUsingGUID("GUID");
+     String returnString = StreamUtil.readIntoString(stream);
+     System.out.println(returnString);
+}
+```
