@@ -10,7 +10,7 @@
 
 [Report API Documentation](https://github.com/gopai/reporting-sdk/wiki/Report-API-Documentation)
 
-[Login Documentation](https://github.com/gopai/reporting-sdk/wiki/Login-Process)
+[Login Documentation](https://github.com/gopai/reporting-sdk/wiki/Login-Documentation)
 
 # reporting-sdk Client for Report API
 
